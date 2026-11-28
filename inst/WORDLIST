@@ -6,6 +6,7 @@ Benchmarking
 Benjamini
 Bonferroni
 CCC
+CMD
 Candès
 Checkpointed
 DIF
@@ -18,6 +19,8 @@ Fannjiang
 Fleiss's
 GLS
 Generalizability
+HIPAA
+HPC
 HTTPS
 Hochberg
 Horvitz
@@ -25,6 +28,7 @@ Hájek
 ICML
 IPW
 IPv
+IRB
 IRR
 Interop
 KiB
@@ -41,6 +45,7 @@ Neyman
 Ollama
 OpenAI
 OpenRouter
+PII
 PPI
 Positivity
 Psychometrics
@@ -49,6 +54,7 @@ RCE
 RMarkdown
 Raphson
 Resumable
+SBOMs
 SDs
 SEs
 SHA
@@ -56,8 +62,11 @@ SRS
 SRSWOR
 Satterthwaite
 Schemas
+Slurm
 Swaminathan
+Symlink
 Untrusted
+Verifiably
 Welch
 Woodbury
 XSS
@@ -95,6 +104,7 @@ nullability
 oversample
 oversampled
 oversized
+pkgdown
 pluggable
 positivity
 prevalences
@@ -107,6 +117,7 @@ scorings
 stressor
 symlink
 symlinked
+symlinks
 th
 tibble
 unbiasedness

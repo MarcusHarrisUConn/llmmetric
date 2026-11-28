@@ -1,4 +1,10 @@
-# llmmetric
+# llmmetric <a href="https://marcusharrisphd.com/llmmetric/"><img src="man/figures/logo.png" align="right" height="139" alt="llmmetric hex logo" /></a>
+
+<!-- badges: start -->
+[![R-CMD-check](https://github.com/MarcusHarrisUConn/llmmetric/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/MarcusHarrisUConn/llmmetric/actions/workflows/R-CMD-check.yaml)
+[![pkgdown](https://github.com/MarcusHarrisUConn/llmmetric/actions/workflows/pkgdown.yaml/badge.svg)](https://github.com/MarcusHarrisUConn/llmmetric/actions/workflows/pkgdown.yaml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-264653.svg)](https://marcusharrisphd.com/llmmetric/LICENSE-text.html)
+<!-- badges: end -->
 
 > **Psychometric reliability, measurement invariance, and error-corrected statistical inference for LLM-coded research data in R.**
 
@@ -95,6 +101,19 @@ ppi_sample_size(target_se = 0.06, n_total = 2000, pilot = fit_ml, term = "x")
 - `vignette("designing-validation-studies", package = "llmmetric")` — Cost-aware D-studies, `ppi_sample_size()` & `ppi_power()`, `ppi_proportion()`, checkpointed batch coding, and APA reporting tables.
 - `vignette("stratified-and-nonlinear-ppi", package = "llmmetric")` — Stratified & Neyman validation sampling (`select_validation_sample()`), Horvitz-Thompson active IPW-PPI, cross-fitted non-linear calibration (`ppi_calibrated()`), and custom offline scorers (`backend_custom()`).
 - [ARCHITECTURE.md](ARCHITECTURE.md) & [SECURITY.md](SECURITY.md) — Formal statistical derivations, architecture, and security audit.
+
+---
+
+## Quantitative Research Suite
+
+| Package | Role | Website |
+| :--- | :--- | :--- |
+| `specshiny` | Interactive simulation-based power, specification, and multiverse design | <https://marcusharrisphd.com/specshiny/> |
+| `airgapllm` | Verifiably offline local LLM workflows with PII redaction and IRB/HIPAA packets | <https://marcusharrisphd.com/airgapllm/> |
+| **`llmmetric`** | **Psychometric validation, DPF invariance, and Prediction-Powered Inference for LLM coding** | **<https://marcusharrisphd.com/llmmetric/>** |
+| `statci` | Statistical verification, calibration, and manuscript auditing | <https://marcusharrisphd.com/statci/> |
+| `slurmpilot` | Reproducible Slurm HPC simulation orchestration, monitoring, and artifact gathering | <https://marcusharrisphd.com/slurmpilot/> |
+| `rcapsule` | Reproducibility capsules, SBOMs, and multi-target containerization | <https://marcusharrisphd.com/rcapsule/> |
 
 ## License
 

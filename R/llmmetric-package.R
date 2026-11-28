@@ -1,4 +1,4 @@
-#' llmmetric: Psychometric Validation and Inference for LLM-Coded Data
+#' llmmetric: Psychometric Validation for Large Language Model Coding
 #'
 #' Treats large language models (LLMs) explicitly as fallible psychometric
 #' measurement instruments. Provides multi-facet structured coding

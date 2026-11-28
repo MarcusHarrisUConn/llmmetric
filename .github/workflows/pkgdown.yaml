@@ -26,13 +26,20 @@ jobs:
         with:
           use-public-rspm: true
 
+      - uses: r-lib/actions/setup-tinytex@v2
+
       - uses: r-lib/actions/setup-r-dependencies@v2
         with:
-          extra-packages: any::pkgdown, local::.
+          extra-packages: any::pkgdown, any::rmarkdown, any::tinytex, local::.
           needs: website
 
       - name: Build site
-        run: pkgdown::build_site_github_pages(new_process = FALSE, install = FALSE)
+        run: |
+          pkgdown::build_site_github_pages(new_process = FALSE, install = FALSE)
+          status <- system2("R", c("CMD", "Rd2pdf", "--force", "--no-preview", "-o", "docs/llmmetric-manual.pdf", "."))
+          if (!identical(status, 0L) || !file.exists("docs/llmmetric-manual.pdf")) stop("Failed to build docs/llmmetric-manual.pdf")
+          rmarkdown::render("inst/guides/llmmetric-guide.Rmd", output_format = "pdf_document", output_file = "llmmetric-guide.pdf", output_dir = "docs", intermediates_dir = tempdir())
+          if (!file.exists("docs/llmmetric-guide.pdf")) stop("Failed to build docs/llmmetric-guide.pdf")
         shell: Rscript {0}
 
       - name: Deploy to GitHub pages

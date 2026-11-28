@@ -1,6 +1,6 @@
 Package: llmmetric
-Title: Psychometric Validation and Inference for LLM-Coded Data
-Version: 0.5.2
+Title: Psychometric Validation for Large Language Model Coding
+Version: 0.6.0
 Authors@R: 
     person(
       given = "Marcus",

@@ -1,8 +1,8 @@
 bibentry(
   bibtype = "Manual",
-  title = "llmmetric: Psychometric Validation and Inference for LLM-Coded Data",
+  title = "llmmetric: Psychometric Validation for Large Language Model Coding",
   author = person(given = "Marcus", family = "Harris"),
   year = "2026",
-  note = "R package version 0.5.1",
+  note = "R package version 0.6.0",
   url = "https://github.com/MarcusHarrisUConn/llmmetric"
 )
