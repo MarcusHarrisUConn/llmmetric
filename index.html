@@ -4,7 +4,12 @@
 <meta charset="UTF-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-<title>Psychometric Validation and Inference for LLM-Coded Data • llmmetric</title>
+<title>Psychometric Validation for Large Language Model Coding • llmmetric</title>
+<!-- favicons --><link rel="icon" type="image/png" sizes="96x96" href="favicon-96x96.png">
+<link rel="icon" type="”image/svg+xml”" href="favicon.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="icon" sizes="any" href="favicon.ico">
+<link rel="manifest" href="site.webmanifest">
 <script src="deps/jquery-3.6.0/jquery-3.6.0.min.js"></script><meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <link href="deps/bootstrap-5.3.8/bootstrap.min.css" rel="stylesheet">
 <script src="deps/bootstrap-5.3.8/bootstrap.bundle.min.js"></script><link href="deps/Source_Sans_Pro-0.5.0/font.css" rel="stylesheet">
@@ -12,9 +17,10 @@
 <link href="deps/Source_Serif_4-0.5.0/font.css" rel="stylesheet">
 <link href="deps/font-awesome-6.5.2/css/all.min.css" rel="stylesheet">
 <link href="deps/font-awesome-6.5.2/css/v4-shims.min.css" rel="stylesheet">
-<script src="deps/headroom-0.11.0/headroom.min.js"></script><script src="deps/headroom-0.11.0/jQuery.headroom.min.js"></script><script src="deps/bootstrap-toc-1.0.1/bootstrap-toc.min.js"></script><script src="deps/clipboard.js-2.0.11/clipboard.min.js"></script><script src="deps/search-1.0.0/autocomplete.jquery.min.js"></script><script src="deps/search-1.0.0/fuse.min.js"></script><script src="deps/search-1.0.0/mark.min.js"></script><!-- pkgdown --><script src="pkgdown.js"></script><meta property="og:title" content="Psychometric Validation and Inference for LLM-Coded Data">
+<script src="deps/headroom-0.11.0/headroom.min.js"></script><script src="deps/headroom-0.11.0/jQuery.headroom.min.js"></script><script src="deps/bootstrap-toc-1.0.1/bootstrap-toc.min.js"></script><script src="deps/clipboard.js-2.0.11/clipboard.min.js"></script><script src="deps/search-1.0.0/autocomplete.jquery.min.js"></script><script src="deps/search-1.0.0/fuse.min.js"></script><script src="deps/search-1.0.0/mark.min.js"></script><!-- pkgdown --><script src="pkgdown.js"></script><meta property="og:title" content="Psychometric Validation for Large Language Model Coding">
 <meta name="description" content="Treats large language models (LLMs) explicitly as fallible measurement instruments for quantitative research data. Orchestrates reproducible multi-facet coding designs with resumable checkpointing, integrity-checked disk caching, strict JSON schema validation, and pluggable OpenAI-compatible, local Ollama, custom R callable, or deterministic mock backends; estimates Generalizability Theory variance components and D-study reliability projections (Brennan, 2001, ISBN:978-0-387-95282-6), calibration against human gold standards and inter-rater reliability ceilings, temporal drift, and Differential Prompt Functioning (DPF); implements stratified/active validation sampling and Prediction-Powered Inference (PPI, PPI++, Horvitz-Thompson IPW-PPI, cross-fitted non-linear calibration, category prevalences, and clustered or multilevel extensions; Angelopoulos et al., 2023 &lt;doi:10.1126/science.adi6000&gt;) alongside validation sample-size planning, APA reporting tables, and ggplot2 diagnostic visualizations.">
 <meta property="og:description" content="Treats large language models (LLMs) explicitly as fallible measurement instruments for quantitative research data. Orchestrates reproducible multi-facet coding designs with resumable checkpointing, integrity-checked disk caching, strict JSON schema validation, and pluggable OpenAI-compatible, local Ollama, custom R callable, or deterministic mock backends; estimates Generalizability Theory variance components and D-study reliability projections (Brennan, 2001, ISBN:978-0-387-95282-6), calibration against human gold standards and inter-rater reliability ceilings, temporal drift, and Differential Prompt Functioning (DPF); implements stratified/active validation sampling and Prediction-Powered Inference (PPI, PPI++, Horvitz-Thompson IPW-PPI, cross-fitted non-linear calibration, category prevalences, and clustered or multilevel extensions; Angelopoulos et al., 2023 &lt;doi:10.1126/science.adi6000&gt;) alongside validation sample-size planning, APA reporting tables, and ggplot2 diagnostic visualizations.">
+<meta property="og:image" content="https://marcusharrisphd.com/llmmetric/logo.png">
 </head>
 <body>
     <a href="#main" class="visually-hidden-focusable">Skip to contents</a>
@@ -24,7 +30,7 @@
 
     <a class="navbar-brand me-2" href="index.html">llmmetric</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.5.2</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.6.0</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -69,8 +75,13 @@
 </nav><div class="container template-home">
 <div class="row">
   <main id="main" class="col-md-9"><div class="section level1">
-<div class="page-header"><h1 id="llmmetric">llmmetric<a class="anchor" aria-label="anchor" href="#llmmetric"></a>
-</h1></div>
+<div class="page-header">
+<img src="logo.png" class="logo" alt=""><h1 id="llmmetric-">llmmetric 
+<a class="anchor" aria-label="anchor" href="#llmmetric-"></a>
+</h1>
+</div>
+<!-- badges: start -->
+
 <blockquote>
 <p><strong>Psychometric reliability, measurement invariance, and error-corrected statistical inference for LLM-coded research data in R.</strong></p>
 </blockquote>
@@ -214,6 +225,55 @@
 <li>
 <a href="ARCHITECTURE.html">ARCHITECTURE.md</a> &amp; <a href="SECURITY.html">SECURITY.md</a> — Formal statistical derivations, architecture, and security audit.</li>
 </ul>
+<hr>
+</div>
+<div class="section level2">
+<h2 id="quantitative-research-suite">Quantitative Research Suite<a class="anchor" aria-label="anchor" href="#quantitative-research-suite"></a>
+</h2>
+<table class="table">
+<colgroup>
+<col width="33%">
+<col width="33%">
+<col width="33%">
+</colgroup>
+<thead><tr>
+<th align="left">Package</th>
+<th align="left">Role</th>
+<th align="left">Website</th>
+</tr></thead>
+<tbody>
+<tr>
+<td align="left"><code>specshiny</code></td>
+<td align="left">Interactive simulation-based power, specification, and multiverse design</td>
+<td align="left"><a href="https://marcusharrisphd.com/specshiny/" class="external-link uri">https://marcusharrisphd.com/specshiny/</a></td>
+</tr>
+<tr>
+<td align="left"><code>airgapllm</code></td>
+<td align="left">Verifiably offline local LLM workflows with PII redaction and IRB/HIPAA packets</td>
+<td align="left"><a href="https://marcusharrisphd.com/airgapllm/" class="external-link uri">https://marcusharrisphd.com/airgapllm/</a></td>
+</tr>
+<tr>
+<td align="left"><strong><code>llmmetric</code></strong></td>
+<td align="left"><strong>Psychometric validation, DPF invariance, and Prediction-Powered Inference for LLM coding</strong></td>
+<td align="left"><strong><a href="https://marcusharrisphd.com/llmmetric/" class="uri">https://marcusharrisphd.com/llmmetric/</a></strong></td>
+</tr>
+<tr>
+<td align="left"><code>statci</code></td>
+<td align="left">Statistical verification, calibration, and manuscript auditing</td>
+<td align="left"><a href="https://marcusharrisphd.com/statci/" class="external-link uri">https://marcusharrisphd.com/statci/</a></td>
+</tr>
+<tr>
+<td align="left"><code>slurmpilot</code></td>
+<td align="left">Reproducible Slurm HPC simulation orchestration, monitoring, and artifact gathering</td>
+<td align="left"><a href="https://marcusharrisphd.com/slurmpilot/" class="external-link uri">https://marcusharrisphd.com/slurmpilot/</a></td>
+</tr>
+<tr>
+<td align="left"><code>rcapsule</code></td>
+<td align="left">Reproducibility capsules, SBOMs, and multi-target containerization</td>
+<td align="left"><a href="https://marcusharrisphd.com/rcapsule/" class="external-link uri">https://marcusharrisphd.com/rcapsule/</a></td>
+</tr>
+</tbody>
+</table>
 </div>
 <div class="section level2">
 <h2 id="license">License<a class="anchor" aria-label="anchor" href="#license"></a>
@@ -252,7 +312,14 @@
 </ul>
 </div>
 
-
+<div class="dev-status">
+<h2 data-toc-skip>Dev status</h2>
+<ul class="list-unstyled">
+<li><a href="https://github.com/MarcusHarrisUConn/llmmetric/actions/workflows/R-CMD-check.yaml" class="external-link"><img src="https://github.com/MarcusHarrisUConn/llmmetric/actions/workflows/R-CMD-check.yaml/badge.svg" alt="R-CMD-check"></a></li>
+<li><a href="https://github.com/MarcusHarrisUConn/llmmetric/actions/workflows/pkgdown.yaml" class="external-link"><img src="https://github.com/MarcusHarrisUConn/llmmetric/actions/workflows/pkgdown.yaml/badge.svg" alt="pkgdown"></a></li>
+<li><a href="https://marcusharrisphd.com/llmmetric/LICENSE-text.html"><img src="https://img.shields.io/badge/License-MIT-264653.svg" alt="License: MIT"></a></li>
+</ul>
+</div>
 
   </aside>
 </div>

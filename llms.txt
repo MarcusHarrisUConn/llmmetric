@@ -133,6 +133,19 @@ ppi_sample_size(target_se = 0.06, n_total = 2000, pilot = fit_ml, term = "x")
   & [SECURITY.md](https://marcusharrisphd.com/llmmetric/SECURITY.md) —
   Formal statistical derivations, architecture, and security audit.
 
+------------------------------------------------------------------------
+
+## Quantitative Research Suite
+
+| Package | Role | Website |
+|:---|:---|:---|
+| `specshiny` | Interactive simulation-based power, specification, and multiverse design | <https://marcusharrisphd.com/specshiny/> |
+| `airgapllm` | Verifiably offline local LLM workflows with PII redaction and IRB/HIPAA packets | <https://marcusharrisphd.com/airgapllm/> |
+| **`llmmetric`** | **Psychometric validation, DPF invariance, and Prediction-Powered Inference for LLM coding** | **<https://marcusharrisphd.com/llmmetric/>** |
+| `statci` | Statistical verification, calibration, and manuscript auditing | <https://marcusharrisphd.com/statci/> |
+| `slurmpilot` | Reproducible Slurm HPC simulation orchestration, monitoring, and artifact gathering | <https://marcusharrisphd.com/slurmpilot/> |
+| `rcapsule` | Reproducibility capsules, SBOMs, and multi-target containerization | <https://marcusharrisphd.com/rcapsule/> |
+
 ## License
 
 MIT © Marcus Harris

@@ -1,5 +1,29 @@
 # Changelog
 
+## llmmetric 0.6.0
+
+### Ecosystem Branding, Live PDF CI & CRAN Finalization
+
+- **Fail-Fast Live PDF Publishing (`.github/workflows/pkgdown.yaml`):**
+  Added `r-lib/actions/setup-tinytex@v2` and fail-fast `R CMD Rd2pdf` +
+  [`rmarkdown::render()`](https://pkgs.rstudio.com/rmarkdown/reference/render.html)
+  build checks for `docs/llmmetric-manual.pdf` and
+  `docs/llmmetric-guide.pdf` in the `pkgdown` deployment workflow so
+  live PDF links never 404.
+- **Hex Logo, Live CI Badges & Suite Cross-Links (`README.md`,
+  `man/figures/logo.png`):** Added the `llmmetric` hex logo (integrated
+  cleanly into `pkgdown`), live GitHub Actions (`R-CMD-check`,
+  `pkgdown`) and MIT license badges, and the Quantitative Research Suite
+  cross-reference table linking all six sibling packages.
+- **CRAN Reviewer Metadata Polish (`DESCRIPTION`, `inst/CITATION`,
+  `cran-comments.md`):** Expanded `Title` cleanly to
+  `"Psychometric Validation for Large Language Model Coding"`, updated
+  `inst/guides/llmmetric-guide.Rmd` and `inst/CITATION` for `0.6.0`, and
+  verified zero URL issues (`urlchecker::url_check()`), zero spelling
+  errors, \> 92% line coverage, and clean remote `--as-cran` checks.
+
+------------------------------------------------------------------------
+
 ## llmmetric 0.5.2
 
 - **CI Test Portability (`tests/testthat/test-schema-cache.R`):**
