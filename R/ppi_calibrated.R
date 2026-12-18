@@ -346,9 +346,9 @@ fit_predict_nonlinear_calibrator <- function(trn_df, val_df, unlab_df,
     z_trn <- (p_trn - p_mu) / p_sd
     z_val <- (p_val_c - p_mu) / p_sd
     z_unlab <- (p_unlab_c - p_mu) / p_sd
-    B_trn <- sapply(seq_len(eff_df), function(d) z_trn^d)
-    B_val <- sapply(seq_len(eff_df), function(d) z_val^d)
-    B_unlab <- sapply(seq_len(eff_df), function(d) z_unlab^d)
+    B_trn <- do.call(cbind, lapply(seq_len(eff_df), function(d) z_trn^d))
+    B_val <- do.call(cbind, lapply(seq_len(eff_df), function(d) z_val^d))
+    B_unlab <- do.call(cbind, lapply(seq_len(eff_df), function(d) z_unlab^d))
   } else {
     B_trn <- matrix(p_trn, ncol = 1L)
     B_val <- matrix(p_val_c, ncol = 1L)

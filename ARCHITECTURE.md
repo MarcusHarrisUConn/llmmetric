@@ -2,10 +2,10 @@
 
 `llmmetric` treats large language models (LLMs) explicitly as fallible psychometric measurement instruments. It integrates four tightly connected layers:
 
-1. **Multi-Facet Structured Coding Engine** — reproducible `unit x prompt x model x temperature x replicate` orchestration with strict JSON schema validation, content-addressed caching, retry handling, and pluggable backends (`backend_openai()`, `backend_ollama()`, `backend_mock()`).
-2. **LLM Psychometrics & Generalizability Suite** — Generalizability Theory (`g_study()`, `d_study()`), calibration against human gold standards (`calibration_metrics()`), and temporal/version drift diagnostics (`check_drift()`).
-3. **Differential Prompt Functioning (DPF) & Fairness Diagnostics** — uniform and non-uniform measurement invariance testing across demographic or experimental subgroups (`dpf_test()`), including prompt-level FDR screening and prompt-by-group interaction tests.
-4. **Measurement-Error-Corrected Downstream Inference** — Prediction-Powered Inference (`ppi_mean()`, `ppi_lm()`, `ppi_glm()`), optimal power-tuning (`PPI++`), and clustered/multilevel extensions (`ppi_clustered()`, `ppi_lmer()`) providing asymptotically valid parameter estimates, confidence intervals, and hypothesis tests when combining large LLM-annotated datasets with smaller human-validated subsets.
+1. **Multi-Facet Structured Coding Engine:** reproducible `unit x prompt x model x temperature x replicate` orchestration with strict JSON schema validation, content-addressed caching, retry handling, and pluggable backends (`backend_openai()`, `backend_ollama()`, `backend_mock()`).
+2. **LLM Psychometrics & Generalizability Suite:** Generalizability Theory (`g_study()`, `d_study()`), calibration against human gold standards (`calibration_metrics()`), and temporal/version drift diagnostics (`check_drift()`).
+3. **Differential Prompt Functioning (DPF) & Fairness Diagnostics:** uniform and non-uniform measurement invariance testing across demographic or experimental subgroups (`dpf_test()`), including prompt-level FDR screening and prompt-by-group interaction tests.
+4. **Measurement-Error-Corrected Downstream Inference:** Prediction-Powered Inference (`ppi_mean()`, `ppi_lm()`, `ppi_glm()`), optimal power-tuning (`PPI++`), and clustered/multilevel extensions (`ppi_clustered()`, `ppi_lmer()`) providing asymptotically valid parameter estimates, confidence intervals, and hypothesis tests when combining large LLM-annotated datasets with smaller human-validated subsets.
 
 ---
 

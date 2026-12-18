@@ -8,21 +8,23 @@ Authors@R:
       role = c("aut", "cre", "cph"),
       email = "marcus.harris.uconn@gmail.com"
     )
-Description: Treats large language models (LLMs) explicitly as fallible
-    measurement instruments for quantitative research data. Orchestrates
-    reproducible multi-facet coding designs with resumable checkpointing,
-    integrity-checked disk caching, strict JSON schema validation, and
-    pluggable 'OpenAI'-compatible, local 'Ollama', custom R callable, or
-    deterministic mock backends; estimates Generalizability Theory variance
-    components and D-study reliability projections (Brennan, 2001,
-    ISBN:978-0-387-95282-6), calibration against human gold standards and
-    inter-rater reliability ceilings, temporal drift, and Differential Prompt
-    Functioning (DPF); implements stratified/active validation sampling and
-    Prediction-Powered Inference (PPI, PPI++, Horvitz-Thompson IPW-PPI,
-    cross-fitted non-linear calibration, category prevalences, and clustered
-    or multilevel extensions; Angelopoulos et al., 2023
-    <doi:10.1126/science.adi6000>) alongside validation sample-size planning,
-    APA reporting tables, and 'ggplot2' diagnostic visualizations.
+Description: Treats large language models explicitly as fallible measurement
+    instruments for quantitative research data. Orchestrates reproducible
+    multi-facet coding designs with resumable checkpointing,
+    integrity-checked disk caching, strict JavaScript Object Notation schema
+    validation, and pluggable 'OpenAI'-compatible, local 'Ollama', custom R
+    callable, or deterministic mock backends. Estimates Generalizability
+    Theory variance components and Decision study reliability projections
+    following Brennan (2001, ISBN:978-0-387-95282-6), calibration against
+    human gold standards and inter-rater reliability ceilings, temporal
+    drift, and Differential Prompt Functioning. Implements stratified and
+    active validation sampling alongside Prediction-Powered Inference
+    following Angelopoulos et al. (2023) <doi:10.1126/science.adi6000>,
+    supporting power-tuned estimation, Horvitz-Thompson inverse-probability
+    weighting, cross-fitted non-linear calibration, category prevalences,
+    clustered and multilevel extensions, validation sample-size planning,
+    American Psychological Association reporting tables, and 'ggplot2'
+    diagnostic visualizations.
 License: MIT + file LICENSE
 URL: https://marcusharrisphd.com/llmmetric/,
     https://github.com/MarcusHarrisUConn/llmmetric
@@ -40,12 +42,12 @@ Imports:
     splines,
     stats,
     tibble,
-    utils
+    utils,
+    withr
 Suggests: 
     knitr,
     rmarkdown,
-    testthat (>= 3.0.0),
-    withr
+    testthat (>= 3.0.0)
 VignetteBuilder: knitr
 Encoding: UTF-8
 Language: en-US

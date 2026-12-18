@@ -32,8 +32,8 @@ model weights hash or runtime parameters).}
 An object of class \code{c("llm_backend_custom", "llm_backend")}.
 }
 \description{
-Wraps any R callable \code{fn(request)} — such as an offline \code{airgapllm}
-pipeline, local Python/C++ model wrapper, or custom heuristic scorer — into
+Wraps any R callable \code{fn(request)} (such as an offline \code{airgapllm}
+pipeline, local Python/C++ model wrapper, or custom heuristic scorer) into
 an \code{llm_backend} compatible with \code{\link[=code_texts]{code_texts()}}, preserving full JSON schema
 validation, retries, content-addressed caching, resumable checkpointing, and
 downstream G-study/DPF/PPI analysis with zero extra package dependencies.

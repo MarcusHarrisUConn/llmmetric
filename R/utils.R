@@ -15,18 +15,7 @@ hash_to_seed <- function(...) {
 #' Evaluate expression with a deterministic seed without mutating global RNG state
 #' @noRd
 with_local_seed <- function(seed, expr) {
-  has_seed <- exists(".Random.seed", envir = globalenv(), inherits = FALSE)
-  if (has_seed) {
-    old_seed <- get(".Random.seed", envir = globalenv(), inherits = FALSE)
-  }
-  on.exit({
-    if (has_seed) {
-      assign(".Random.seed", old_seed, envir = globalenv())
-    } else if (exists(".Random.seed", envir = globalenv(), inherits = FALSE)) {
-      rm(".Random.seed", envir = globalenv())
-    }
-  }, add = TRUE)
-  set.seed(as.integer(seed))
+  withr::local_seed(as.integer(seed))
   force(expr)
 }
 

@@ -119,7 +119,7 @@ $$
        {\mathrm{tr}\!\big(\hat{H}^{-1}(\hat{V}_{\tilde{g},\mathcal{L}} + \frac{n}{N}\hat{V}_{\tilde{g},\mathcal{U}})\hat{H}^{-1}\big)}.
 $$
 
-For clustered and multilevel designs (`ppi_clustered()`, `ppi_lmer()`), scores are aggregated within clusters before squaring—handling both disjoint cluster validation (via exact Woodbury GLS weights) and overlapping within-cluster validation (via total-cluster inverse-variance weights)—to preserve exact unbiasedness and nominal coverage under strong intra-cluster correlation.
+For clustered and multilevel designs (`ppi_clustered()`, `ppi_lmer()`), scores are aggregated within clusters before squaring, handling both disjoint cluster validation (via exact Woodbury GLS weights) and overlapping within-cluster validation (via total-cluster inverse-variance weights), to preserve exact unbiasedness and nominal coverage under strong intra-cluster correlation.
 
 ```{r guide-ppi}
 unit_df <- aggregate_scores(ema_coded, score_col = "llm_score")

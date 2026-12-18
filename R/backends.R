@@ -727,8 +727,8 @@ backend_score.llm_backend_ollama <- function(backend, request, ...) {
 
 #' Custom R-Function LLM Coding Backend Adapter
 #'
-#' Wraps any R callable `fn(request)` — such as an offline `airgapllm`
-#' pipeline, local Python/C++ model wrapper, or custom heuristic scorer — into
+#' Wraps any R callable `fn(request)` (such as an offline `airgapllm`
+#' pipeline, local Python/C++ model wrapper, or custom heuristic scorer) into
 #' an `llm_backend` compatible with [code_texts()], preserving full JSON schema
 #' validation, retries, content-addressed caching, resumable checkpointing, and
 #' downstream G-study/DPF/PPI analysis with zero extra package dependencies.

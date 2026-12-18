@@ -18,7 +18,7 @@ knitr::opts_chunk$set(
 
 ## Why Treat LLMs as Psychometric Measurement Instruments?
 
-When researchers use large language models (LLMs) to code open-ended survey responses, therapy transcripts, or daily ecological momentary assessment (EMA) diaries into quantitative scores, the resulting variables behave like ratings from fallible human judges—except with new error sources:
+When researchers use large language models (LLMs) to code open-ended survey responses, therapy transcripts, or daily ecological momentary assessment (EMA) diaries into quantitative scores, the resulting variables behave like ratings from fallible human judges, with several new error sources:
 
 1. **Facet variance:** scores fluctuate across prompt wordings, model families, and sampling temperatures.
 2. **Miscalibration & drift:** LLM scores may exhibit scale compression, intercept shifts, or temporal drift across API updates.
@@ -35,7 +35,7 @@ library(llmmetric)
 
 ## 1. Multi-Facet Structured Coding with Caching & Schema Validation
 
-In production you plug in `backend_openai()` (any OpenAI-compatible HTTP endpoint) or `backend_ollama()` (local Ollama models). For offline reproducibility, prototyping, and power analysis, `llmmetric` provides `backend_mock()`—a deterministic synthetic LLM rater parameterized by explicit variance components, calibration bias, subgroup DPF, and drift.
+In production you plug in `backend_openai()` (any OpenAI-compatible HTTP endpoint) or `backend_ollama()` (local Ollama models). For offline reproducibility, prototyping, and power analysis, `llmmetric` provides `backend_mock()`, a deterministic synthetic LLM rater parameterized by explicit variance components, calibration bias, subgroup DPF, and drift.
 
 ```{r coding-pipeline}
 # Define a strict JSON output schema
@@ -169,7 +169,7 @@ autoplot(drift_res)
 
 ## 4. Differential Prompt Functioning (DPF) & Fairness Diagnostics
 
-High overall correlation with human scores can still mask systematic subgroup bias. `dpf_test()` adapts nested DIF regression models to test **uniform** (parallel intercept shift) and **non-uniform** (slope difference) bias conditional on human gold-standard scores—using unit-clustered sandwich tests automatically when units appear across multiple prompts:
+High overall correlation with human scores can still mask systematic subgroup bias. `dpf_test()` adapts nested DIF regression models to test **uniform** (parallel intercept shift) and **non-uniform** (slope difference) bias conditional on human gold-standard scores, using unit-clustered sandwich tests automatically when units appear across multiple prompts:
 
 ```{r dpf}
 dpf <- dpf_test(

@@ -20,7 +20,7 @@ knitr::opts_chunk$set(
 
 Standard Prediction-Powered Inference (`PPI` / `PPI++`) assumes that the human-validated subset is drawn by simple random sampling (SRS) and uses linear gradient rectifiers on the raw LLM predictions. In real applied studies, researchers routinely encounter three additional challenges:
 
-1. **Unequal-probability validation sampling (`select_validation_sample()` + IPW-PPI):** When a minority subgroup represents only 15% of a corpus—or when extreme scores matter most—researchers oversample rare strata to maximize Differential Prompt Functioning (DPF) power or Neyman precision. Passing exact inclusion probabilities $\pi_i$ or Horvitz-Thompson weights $w_i = 1/\pi_i$ to `ppi_mean()` and `ppi_lm()` activates exact Active / IPW-PPI++ estimation (Zrnic & Candès, 2024).
+1. **Unequal-probability validation sampling (`select_validation_sample()` + IPW-PPI):** When a minority subgroup represents only 15% of a corpus, or when extreme scores matter most, researchers oversample rare strata to maximize Differential Prompt Functioning (DPF) power or Neyman precision. Passing exact inclusion probabilities $\pi_i$ or Horvitz-Thompson weights $w_i = 1/\pi_i$ to `ppi_mean()` and `ppi_lm()` activates exact Active / IPW-PPI++ estimation (Zrnic & Candès, 2024).
 2. **Non-linear LLM score distortion (`ppi_calibrated()`):** LLM ratings frequently suffer from floor/ceiling compression, S-curve saturation, or covariate-dependent non-linear distortion. `ppi_calibrated()` learns a $K$-fold cross-fitted natural spline, polynomial, logistic, or custom calibrator strictly out-of-fold before applying `PPI++`, preserving exact unbiasedness while slashing standard errors.
 3. **Offline and custom scoring pipelines (`backend_custom()`):** Many research teams run local open-weights models, institutional endpoints, or offline packages (such as `airgapllm`) rather than hosted APIs. `backend_custom()` wraps any R callable into `code_texts()` with zero added dependencies.
 
@@ -59,7 +59,7 @@ corpus <- tibble::tibble(
 )
 ```
 
-To ensure adequate statistical power for minority-group DPF auditing, we draw $n = 160$ human validation texts using **equal allocation** across the two subgroups (80 majority + 80 minority)—oversampling the minority stratum by nearly $6\times$:
+To ensure adequate statistical power for minority-group DPF auditing, we draw $n = 160$ human validation texts using **equal allocation** across the two subgroups (80 majority + 80 minority), oversampling the minority stratum by nearly $6\times$:
 
 ```{r sample-stratified}
 vs_equal <- select_validation_sample(
@@ -150,7 +150,7 @@ autoplot(
 )
 ```
 
-IPW-PPI++ accurately recovers the population intercept, predictor slope, and subgroup difference while shrinking confidence intervals substantially relative to IPW Human-Only estimation—and avoiding the dramatic bias of Naive LLM regression.
+IPW-PPI++ accurately recovers the population intercept, predictor slope, and subgroup difference while shrinking confidence intervals substantially relative to IPW Human-Only estimation and avoiding the dramatic bias of Naive LLM regression.
 
 ---
 
@@ -203,7 +203,7 @@ Researchers can also supply a completely custom calibration learner via `calibra
 
 ## 4. Integrating Local & Offline Models via `backend_custom()`
 
-When your workflow uses a local open-weights LLM, an institutional Python/C++ runner, or an air-gapped R package (such as `airgapllm`), `backend_custom()` adapts any R function `fn(request)` directly into `code_texts()`—giving you full JSON schema validation, retry handling, content-addressed disk caching, resumable checkpointing, and direct entry into `g_study()`, `dpf_test()`, and `ppi_lm()` with zero added dependencies:
+When your workflow uses a local open-weights LLM, an institutional Python/C++ runner, or an air-gapped R package (such as `airgapllm`), `backend_custom()` adapts any R function `fn(request)` directly into `code_texts()`, giving you full JSON schema validation, retry handling, content-addressed disk caching, resumable checkpointing, and direct entry into `g_study()`, `dpf_test()`, and `ppi_lm()` with zero added dependencies:
 
 ```{r custom-backend}
 # Wrap any local scorer into an llmmetric backend

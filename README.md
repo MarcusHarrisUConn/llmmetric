@@ -8,7 +8,7 @@
 
 > **Psychometric reliability, measurement invariance, and error-corrected statistical inference for LLM-coded research data in R.**
 
-Researchers across psychology, education, sociology, management, and health sciences increasingly use large language models (LLMs) to code open-ended survey responses, therapy transcripts, interviews, and ecological momentary assessment (EMA) diaries into quantitative variables. Treating LLM outputs as error-free gold-standard measurements ignores prompt sensitivity, model drift, subgroup bias, and measurement error—invalidating standard errors, confidence intervals, and *p*-values in downstream analyses.
+Researchers across psychology, education, sociology, management, and health sciences increasingly use large language models (LLMs) to code open-ended survey responses, therapy transcripts, interviews, and ecological momentary assessment (EMA) diaries into quantitative variables. Treating LLM outputs as error-free gold-standard measurements ignores prompt sensitivity, model drift, subgroup bias, and measurement error, invalidating standard errors, confidence intervals, and *p*-values in downstream analyses.
 
 `llmmetric` bridges modern AI annotation pipelines and formal psychometric & statistical theory by treating **LLMs explicitly as fallible measurement instruments**.
 
@@ -29,7 +29,10 @@ Researchers across psychology, education, sociology, management, and health scie
 ## Installation
 
 ```r
-# Install development version from GitHub
+# Install from CRAN (when available)
+install.packages("llmmetric")
+
+# Or install the development version from GitHub
 # install.packages("remotes")
 remotes::install_github("MarcusHarrisUConn/llmmetric")
 ```
@@ -95,12 +98,12 @@ ppi_sample_size(target_se = 0.06, n_total = 2000, pilot = fit_ml, term = "x")
 ## Documentation, Vignettes & Reference Website
 
 - **Website:** <https://marcusharrisphd.com/llmmetric/>
-- `vignette("getting-started", package = "llmmetric")` — End-to-end psychometric coding, G/D-study, DPF, drift, and PPI++ workflow.
-- `vignette("ppi-coverage-proof", package = "llmmetric")` — Monte Carlo simulation proof showing nominal 95% CI coverage for PPI / PPI++ / `ppi_lmer` where naive LLM regressions fail.
-- `vignette("dpf-and-fairness", package = "llmmetric")` — Differential Prompt Functioning, multi-group invariance, human inter-rater ceilings (`human_irr()`), and bias mitigation.
-- `vignette("designing-validation-studies", package = "llmmetric")` — Cost-aware D-studies, `ppi_sample_size()` & `ppi_power()`, `ppi_proportion()`, checkpointed batch coding, and APA reporting tables.
-- `vignette("stratified-and-nonlinear-ppi", package = "llmmetric")` — Stratified & Neyman validation sampling (`select_validation_sample()`), Horvitz-Thompson active IPW-PPI, cross-fitted non-linear calibration (`ppi_calibrated()`), and custom offline scorers (`backend_custom()`).
-- [ARCHITECTURE.md](ARCHITECTURE.md) & [SECURITY.md](SECURITY.md) — Formal statistical derivations, architecture, and security audit.
+- `vignette("getting-started", package = "llmmetric")`: End-to-end psychometric coding, G/D-study, DPF, drift, and PPI++ workflow.
+- `vignette("ppi-coverage-proof", package = "llmmetric")`: Monte Carlo simulation proof showing nominal 95% CI coverage for PPI / PPI++ / `ppi_lmer` where naive LLM regressions fail.
+- `vignette("dpf-and-fairness", package = "llmmetric")`: Differential Prompt Functioning, multi-group invariance, human inter-rater ceilings (`human_irr()`), and bias mitigation.
+- `vignette("designing-validation-studies", package = "llmmetric")`: Cost-aware D-studies, `ppi_sample_size()` & `ppi_power()`, `ppi_proportion()`, checkpointed batch coding, and APA reporting tables.
+- `vignette("stratified-and-nonlinear-ppi", package = "llmmetric")`: Stratified & Neyman validation sampling (`select_validation_sample()`), Horvitz-Thompson active IPW-PPI, cross-fitted non-linear calibration (`ppi_calibrated()`), and custom offline scorers (`backend_custom()`).
+- [Architecture](https://marcusharrisphd.com/llmmetric/ARCHITECTURE.html) & [Security](https://marcusharrisphd.com/llmmetric/SECURITY.html): Formal statistical derivations, architecture, and security audit.
 
 ---
 
