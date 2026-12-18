@@ -47,7 +47,7 @@
   `jsonlite::toJSON(..., auto_unbox = TRUE)` always serialize
   `"required": ["score"]` (and `"required": []` / `"enum": [...]`) as
   JSON arrays rather than bare strings when a schema has a single
-  required field—fixing HTTP 400 rejections on live Ollama `/api/chat`
+  required field, fixing HTTP 400 rejections on live Ollama `/api/chat`
   and OpenAI Structured Outputs endpoints.
 
 ### Cross-Platform & Windows Compatibility Fixes
@@ -218,8 +218,8 @@
   Added `weights` and `inclusion_prob` parameters implementing exact
   Active/IPW-PPI++ (Zrnic & Candès, 2024) with Hájek weight
   normalization, optimal IPW power-tuning
-  $`\hat{\lambda}^*_{\text{IPW}}`$, and valid IPW sandwich
-  SEs—preserving nominal ~95% CI coverage under unequal-probability
+  $`\hat{\lambda}^*_{\text{IPW}}`$, and valid IPW sandwich SEs,
+  preserving nominal ~95% CI coverage under unequal-probability
   stratified validation sampling (verified via Monte Carlo simulation
   tests).
 - **Cross-Fitted Non-Linear Calibration
@@ -288,12 +288,12 @@
   ([`human_irr()`](https://marcusharrisphd.com/llmmetric/reference/human_irr.md) +
   [`autoplot.llm_human_irr()`](https://marcusharrisphd.com/llmmetric/reference/autoplot.llm_human_irr.md)):**
   Computes human-vs-human reliability across two or more annotators in
-  wide or long format—continuous $`\mathrm{ICC}(A,1)`$,
+  wide or long format (continuous $`\mathrm{ICC}(A,1)`$,
   $`\mathrm{ICC}(A,k)`$, $`\mathrm{ICC}(C,1)`$, $`\mathrm{ICC}(C,k)`$
-  (with automatic REML handling for unbalanced ratings), pairwise
+  with automatic REML handling for unbalanced ratings, pairwise
   $`r/\rho`$/RMSE, plus categorical/ordinal percent agreement, Cohen’s
-  $`\kappa`$, Fleiss’s $`\kappa`$ (with analytic SE/CI), and multi-rater
-  Krippendorff’s $`\alpha`$—and benchmarks LLM calibration directly
+  $`\kappa`$, Fleiss’s $`\kappa`$ with analytic SE/CI, and multi-rater
+  Krippendorff’s $`\alpha`$) and benchmarks LLM calibration directly
   against the human ceiling.
 - **Resumable Checkpointed Batch Coding
   ([`code_texts()`](https://marcusharrisphd.com/llmmetric/reference/code_texts.md)):**

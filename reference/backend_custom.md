@@ -1,7 +1,7 @@
 # Custom R-Function LLM Coding Backend Adapter
 
-Wraps any R callable `fn(request)` — such as an offline `airgapllm`
-pipeline, local Python/C++ model wrapper, or custom heuristic scorer —
+Wraps any R callable `fn(request)` (such as an offline `airgapllm`
+pipeline, local Python/C++ model wrapper, or custom heuristic scorer)
 into an `llm_backend` compatible with
 [`code_texts()`](https://marcusharrisphd.com/llmmetric/reference/code_texts.md),
 preserving full JSON schema validation, retries, content-addressed

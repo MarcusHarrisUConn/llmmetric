@@ -4,14 +4,14 @@
 psychometric measurement instruments. It integrates four tightly
 connected layers:
 
-1.  **Multi-Facet Structured Coding Engine** — reproducible
+1.  **Multi-Facet Structured Coding Engine:** reproducible
     `unit x prompt x model x temperature x replicate` orchestration with
     strict JSON schema validation, content-addressed caching, retry
     handling, and pluggable backends
     ([`backend_openai()`](https://marcusharrisphd.com/llmmetric/reference/backend_openai.md),
     [`backend_ollama()`](https://marcusharrisphd.com/llmmetric/reference/backend_ollama.md),
     [`backend_mock()`](https://marcusharrisphd.com/llmmetric/reference/backend_mock.md)).
-2.  **LLM Psychometrics & Generalizability Suite** — Generalizability
+2.  **LLM Psychometrics & Generalizability Suite:** Generalizability
     Theory
     ([`g_study()`](https://marcusharrisphd.com/llmmetric/reference/g_study.md),
     [`d_study()`](https://marcusharrisphd.com/llmmetric/reference/d_study.md)),
@@ -19,13 +19,13 @@ connected layers:
     ([`calibration_metrics()`](https://marcusharrisphd.com/llmmetric/reference/calibration_metrics.md)),
     and temporal/version drift diagnostics
     ([`check_drift()`](https://marcusharrisphd.com/llmmetric/reference/check_drift.md)).
-3.  **Differential Prompt Functioning (DPF) & Fairness Diagnostics** —
+3.  **Differential Prompt Functioning (DPF) & Fairness Diagnostics:**
     uniform and non-uniform measurement invariance testing across
     demographic or experimental subgroups
     ([`dpf_test()`](https://marcusharrisphd.com/llmmetric/reference/dpf_test.md)),
     including prompt-level FDR screening and prompt-by-group interaction
     tests.
-4.  **Measurement-Error-Corrected Downstream Inference** —
+4.  **Measurement-Error-Corrected Downstream Inference:**
     Prediction-Powered Inference
     ([`ppi_mean()`](https://marcusharrisphd.com/llmmetric/reference/ppi_mean.md),
     [`ppi_lm()`](https://marcusharrisphd.com/llmmetric/reference/ppi_lm.md),

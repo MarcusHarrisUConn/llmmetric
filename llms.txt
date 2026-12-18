@@ -10,8 +10,8 @@ open-ended survey responses, therapy transcripts, interviews, and
 ecological momentary assessment (EMA) diaries into quantitative
 variables. Treating LLM outputs as error-free gold-standard measurements
 ignores prompt sensitivity, model drift, subgroup bias, and measurement
-error—invalidating standard errors, confidence intervals, and *p*-values
-in downstream analyses.
+error, invalidating standard errors, confidence intervals, and
+*p*-values in downstream analyses.
 
 `llmmetric` bridges modern AI annotation pipelines and formal
 psychometric & statistical theory by treating **LLMs explicitly as
@@ -35,7 +35,10 @@ fallible measurement instruments**.
 
 ``` r
 
-# Install development version from GitHub
+# Install from CRAN (when available)
+install.packages("llmmetric")
+
+# Or install the development version from GitHub
 # install.packages("remotes")
 remotes::install_github("MarcusHarrisUConn/llmmetric")
 ```
@@ -104,33 +107,33 @@ ppi_sample_size(target_se = 0.06, n_total = 2000, pilot = fit_ml, term = "x")
 ## Documentation, Vignettes & Reference Website
 
 - **Website:** <https://marcusharrisphd.com/llmmetric/>
-- [`vignette("getting-started", package = "llmmetric")`](https://marcusharrisphd.com/llmmetric/articles/getting-started.md)
-  — End-to-end psychometric coding, G/D-study, DPF, drift, and PPI++
+- [`vignette("getting-started", package = "llmmetric")`](https://marcusharrisphd.com/llmmetric/articles/getting-started.md):
+  End-to-end psychometric coding, G/D-study, DPF, drift, and PPI++
   workflow.
-- [`vignette("ppi-coverage-proof", package = "llmmetric")`](https://marcusharrisphd.com/llmmetric/articles/ppi-coverage-proof.md)
-  — Monte Carlo simulation proof showing nominal 95% CI coverage for PPI
-  / PPI++ / `ppi_lmer` where naive LLM regressions fail.
-- [`vignette("dpf-and-fairness", package = "llmmetric")`](https://marcusharrisphd.com/llmmetric/articles/dpf-and-fairness.md)
-  — Differential Prompt Functioning, multi-group invariance, human
+- [`vignette("ppi-coverage-proof", package = "llmmetric")`](https://marcusharrisphd.com/llmmetric/articles/ppi-coverage-proof.md):
+  Monte Carlo simulation proof showing nominal 95% CI coverage for PPI /
+  PPI++ / `ppi_lmer` where naive LLM regressions fail.
+- [`vignette("dpf-and-fairness", package = "llmmetric")`](https://marcusharrisphd.com/llmmetric/articles/dpf-and-fairness.md):
+  Differential Prompt Functioning, multi-group invariance, human
   inter-rater ceilings
   ([`human_irr()`](https://marcusharrisphd.com/llmmetric/reference/human_irr.md)),
   and bias mitigation.
-- [`vignette("designing-validation-studies", package = "llmmetric")`](https://marcusharrisphd.com/llmmetric/articles/designing-validation-studies.md)
-  — Cost-aware D-studies,
+- [`vignette("designing-validation-studies", package = "llmmetric")`](https://marcusharrisphd.com/llmmetric/articles/designing-validation-studies.md):
+  Cost-aware D-studies,
   [`ppi_sample_size()`](https://marcusharrisphd.com/llmmetric/reference/ppi_sample_size.md)
   &
   [`ppi_power()`](https://marcusharrisphd.com/llmmetric/reference/ppi_power.md),
   [`ppi_proportion()`](https://marcusharrisphd.com/llmmetric/reference/ppi_proportion.md),
   checkpointed batch coding, and APA reporting tables.
-- [`vignette("stratified-and-nonlinear-ppi", package = "llmmetric")`](https://marcusharrisphd.com/llmmetric/articles/stratified-and-nonlinear-ppi.md)
-  — Stratified & Neyman validation sampling
+- [`vignette("stratified-and-nonlinear-ppi", package = "llmmetric")`](https://marcusharrisphd.com/llmmetric/articles/stratified-and-nonlinear-ppi.md):
+  Stratified & Neyman validation sampling
   ([`select_validation_sample()`](https://marcusharrisphd.com/llmmetric/reference/select_validation_sample.md)),
   Horvitz-Thompson active IPW-PPI, cross-fitted non-linear calibration
   ([`ppi_calibrated()`](https://marcusharrisphd.com/llmmetric/reference/ppi_calibrated.md)),
   and custom offline scorers
   ([`backend_custom()`](https://marcusharrisphd.com/llmmetric/reference/backend_custom.md)).
-- [ARCHITECTURE.md](https://marcusharrisphd.com/llmmetric/ARCHITECTURE.md)
-  & [SECURITY.md](https://marcusharrisphd.com/llmmetric/SECURITY.md) —
+- [Architecture](https://marcusharrisphd.com/llmmetric/ARCHITECTURE.html)
+  & [Security](https://marcusharrisphd.com/llmmetric/SECURITY.html):
   Formal statistical derivations, architecture, and security audit.
 
 ------------------------------------------------------------------------

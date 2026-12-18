@@ -13,9 +13,9 @@ errors**, naive LLM regressions produce:
 
 - biased point estimates, and
 - **severely anti-conservative confidence intervals** whose true
-  coverage collapses far below the nominal 95% level—especially as $`N`$
-  grows large (making the biased CI even narrower around the wrong
-  value!).
+  coverage collapses far below the nominal 95% level, especially as
+  $`N`$ grows large (making the biased CI even narrower around the wrong
+  value).
 
 Prediction-Powered Inference (`PPI`, Angelopoulos et al., 2023) and
 Power-Tuned PPI (`PPI++`, Angelopoulos et al., 2024) solve this by
@@ -178,8 +178,8 @@ Look at the dual win of **PPI++**:
   nominal ~95% coverage.
 - **Efficiency:** Compared to Human-Only OLS ($`n = 120`$), PPI++
   substantially reduces RMSE and shrinks confidence interval width by
-  borrowing information from the $`N = 1{,}000`$ unlabeled LLM
-  scores—without introducing bias.
+  borrowing information from the $`N = 1{,}000`$ unlabeled LLM scores
+  without introducing bias.
 
 ------------------------------------------------------------------------
 

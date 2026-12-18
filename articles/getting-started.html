@@ -92,8 +92,8 @@
 <p>When researchers use large language models (LLMs) to code open-ended
 survey responses, therapy transcripts, or daily ecological momentary
 assessment (EMA) diaries into quantitative scores, the resulting
-variables behave like ratings from fallible human judges—except with new
-error sources:</p>
+variables behave like ratings from fallible human judges, with several
+new error sources:</p>
 <ol style="list-style-type: decimal">
 <li>
 <strong>Facet variance:</strong> scores fluctuate across prompt
@@ -124,7 +124,7 @@ Validation<a class="anchor" aria-label="anchor" href="#multi-facet-structured-co
 <p>In production you plug in <code><a href="../reference/backend_openai.html">backend_openai()</a></code> (any
 OpenAI-compatible HTTP endpoint) or <code><a href="../reference/backend_ollama.html">backend_ollama()</a></code> (local
 Ollama models). For offline reproducibility, prototyping, and power
-analysis, <code>llmmetric</code> provides <code><a href="../reference/backend_mock.html">backend_mock()</a></code>—a
+analysis, <code>llmmetric</code> provides <code><a href="../reference/backend_mock.html">backend_mock()</a></code>, a
 deterministic synthetic LLM rater parameterized by explicit variance
 components, calibration bias, subgroup DPF, and drift.</p>
 <div class="sourceCode" id="cb2"><pre class="downlit sourceCode r">
@@ -348,7 +348,7 @@ Diagnostics<a class="anchor" aria-label="anchor" href="#differential-prompt-func
 subgroup bias. <code><a href="../reference/dpf_test.html">dpf_test()</a></code> adapts nested DIF regression
 models to test <strong>uniform</strong> (parallel intercept shift) and
 <strong>non-uniform</strong> (slope difference) bias conditional on
-human gold-standard scores—using unit-clustered sandwich tests
+human gold-standard scores, using unit-clustered sandwich tests
 automatically when units appear across multiple prompts:</p>
 <div class="sourceCode" id="cb10"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">dpf</span> <span class="op">&lt;-</span> <span class="fu"><a href="../reference/dpf_test.html">dpf_test</a></span><span class="op">(</span></span>

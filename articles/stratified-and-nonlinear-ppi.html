@@ -98,10 +98,10 @@ encounter three additional challenges:</p>
 <li>
 <strong>Unequal-probability validation sampling
 (<code><a href="../reference/select_validation_sample.html">select_validation_sample()</a></code> + IPW-PPI):</strong> When a
-minority subgroup represents only 15% of a corpus—or when extreme scores
-matter most—researchers oversample rare strata to maximize Differential
-Prompt Functioning (DPF) power or Neyman precision. Passing exact
-inclusion probabilities
+minority subgroup represents only 15% of a corpus, or when extreme
+scores matter most, researchers oversample rare strata to maximize
+Differential Prompt Functioning (DPF) power or Neyman precision. Passing
+exact inclusion probabilities
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>π</mi><mi>i</mi></msub><annotation encoding="application/x-tex">\pi_i</annotation></semantics></math>
 or Horvitz-Thompson weights
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>w</mi><mi>i</mi></msub><mo>=</mo><mn>1</mn><mi>/</mi><msub><mi>π</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">w_i = 1/\pi_i</annotation></semantics></math>
@@ -166,7 +166,7 @@ systematic downward bias and slope attenuation:</p>
 we draw
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>160</mn></mrow><annotation encoding="application/x-tex">n = 160</annotation></semantics></math>
 human validation texts using <strong>equal allocation</strong> across
-the two subgroups (80 majority + 80 minority)—oversampling the minority
+the two subgroups (80 majority + 80 minority), oversampling the minority
 stratum by nearly
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6</mn><mo>×</mo></mrow><annotation encoding="application/x-tex">6\times</annotation></semantics></math>:</p>
 <div class="sourceCode" id="cb3"><pre class="downlit sourceCode r">
@@ -311,7 +311,7 @@ regression via <code><a href="../reference/ppi_lm.html">ppi_lm()</a></code>:</p>
 <p><img src="stratified-and-nonlinear-ppi_files/figure-html/plot-ipw-lm-1.png" class="r-plt" alt="" width="672"></p>
 <p>IPW-PPI++ accurately recovers the population intercept, predictor
 slope, and subgroup difference while shrinking confidence intervals
-substantially relative to IPW Human-Only estimation—and avoiding the
+substantially relative to IPW Human-Only estimation and avoiding the
 dramatic bias of Naive LLM regression.</p>
 <hr>
 </div>
@@ -414,7 +414,7 @@ from another package).</p>
 Python/C++ runner, or an air-gapped R package (such as
 <code>airgapllm</code>), <code><a href="../reference/backend_custom.html">backend_custom()</a></code> adapts any R
 function <code>fn(request)</code> directly into
-<code><a href="../reference/code_texts.html">code_texts()</a></code>—giving you full JSON schema validation, retry
+<code><a href="../reference/code_texts.html">code_texts()</a></code>, giving you full JSON schema validation, retry
 handling, content-addressed disk caching, resumable checkpointing, and
 direct entry into <code><a href="../reference/g_study.html">g_study()</a></code>, <code><a href="../reference/dpf_test.html">dpf_test()</a></code>, and
 <code><a href="../reference/ppi_lm.html">ppi_lm()</a></code> with zero added dependencies:</p>

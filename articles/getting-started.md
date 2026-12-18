@@ -5,8 +5,8 @@
 When researchers use large language models (LLMs) to code open-ended
 survey responses, therapy transcripts, or daily ecological momentary
 assessment (EMA) diaries into quantitative scores, the resulting
-variables behave like ratings from fallible human judges—except with new
-error sources:
+variables behave like ratings from fallible human judges, with several
+new error sources:
 
 1.  **Facet variance:** scores fluctuate across prompt wordings, model
     families, and sampling temperatures.
@@ -36,8 +36,8 @@ In production you plug in
 [`backend_ollama()`](https://marcusharrisphd.com/llmmetric/reference/backend_ollama.md)
 (local Ollama models). For offline reproducibility, prototyping, and
 power analysis, `llmmetric` provides
-[`backend_mock()`](https://marcusharrisphd.com/llmmetric/reference/backend_mock.md)—a
-deterministic synthetic LLM rater parameterized by explicit variance
+[`backend_mock()`](https://marcusharrisphd.com/llmmetric/reference/backend_mock.md),
+a deterministic synthetic LLM rater parameterized by explicit variance
 components, calibration bias, subgroup DPF, and drift.
 
 ``` r
@@ -291,7 +291,7 @@ subgroup bias.
 [`dpf_test()`](https://marcusharrisphd.com/llmmetric/reference/dpf_test.md)
 adapts nested DIF regression models to test **uniform** (parallel
 intercept shift) and **non-uniform** (slope difference) bias conditional
-on human gold-standard scores—using unit-clustered sandwich tests
+on human gold-standard scores, using unit-clustered sandwich tests
 automatically when units appear across multiple prompts:
 
 ``` r

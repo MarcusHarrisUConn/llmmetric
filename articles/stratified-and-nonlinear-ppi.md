@@ -10,7 +10,7 @@ studies, researchers routinely encounter three additional challenges:
 1.  **Unequal-probability validation sampling
     ([`select_validation_sample()`](https://marcusharrisphd.com/llmmetric/reference/select_validation_sample.md) +
     IPW-PPI):** When a minority subgroup represents only 15% of a
-    corpus—or when extreme scores matter most—researchers oversample
+    corpus, or when extreme scores matter most, researchers oversample
     rare strata to maximize Differential Prompt Functioning (DPF) power
     or Neyman precision. Passing exact inclusion probabilities $`\pi_i`$
     or Horvitz-Thompson weights $`w_i = 1/\pi_i`$ to
@@ -80,7 +80,7 @@ corpus <- tibble::tibble(
 
 To ensure adequate statistical power for minority-group DPF auditing, we
 draw $`n = 160`$ human validation texts using **equal allocation**
-across the two subgroups (80 majority + 80 minority)—oversampling the
+across the two subgroups (80 majority + 80 minority), oversampling the
 minority stratum by nearly $`6\times`$:
 
 ``` r
@@ -240,7 +240,7 @@ autoplot(
 
 IPW-PPI++ accurately recovers the population intercept, predictor slope,
 and subgroup difference while shrinking confidence intervals
-substantially relative to IPW Human-Only estimation—and avoiding the
+substantially relative to IPW Human-Only estimation and avoiding the
 dramatic bias of Naive LLM regression.
 
 ------------------------------------------------------------------------
@@ -343,9 +343,10 @@ When your workflow uses a local open-weights LLM, an institutional
 Python/C++ runner, or an air-gapped R package (such as `airgapllm`),
 [`backend_custom()`](https://marcusharrisphd.com/llmmetric/reference/backend_custom.md)
 adapts any R function `fn(request)` directly into
-[`code_texts()`](https://marcusharrisphd.com/llmmetric/reference/code_texts.md)—giving
-you full JSON schema validation, retry handling, content-addressed disk
-caching, resumable checkpointing, and direct entry into
+[`code_texts()`](https://marcusharrisphd.com/llmmetric/reference/code_texts.md),
+giving you full JSON schema validation, retry handling,
+content-addressed disk caching, resumable checkpointing, and direct
+entry into
 [`g_study()`](https://marcusharrisphd.com/llmmetric/reference/g_study.md),
 [`dpf_test()`](https://marcusharrisphd.com/llmmetric/reference/dpf_test.md),
 and
