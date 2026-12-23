@@ -164,7 +164,7 @@ llmmetric_shiny_ui <- function() {
       margin-bottom: 1rem;
     }
     .llm-kpi-card {
-      background: var(--bs-card-bg, #ffffff);
+      background: #ffffff;
       border: 1px solid var(--bs-border-color, #e2e8f0);
       border-radius: 12px;
       padding: 0.85rem 1rem;
@@ -174,19 +174,31 @@ llmmetric_shiny_ui <- function() {
       font-size: 0.76rem;
       text-transform: uppercase;
       letter-spacing: 0.05em;
-      color: var(--bs-secondary-color, #64748b);
+      color: #64748b;
       font-weight: 600;
     }
     .llm-kpi-value {
       font-size: 1.45rem;
       font-weight: 700;
       margin-top: 0.2rem;
-      color: var(--bs-body-color, #0f172a);
+      color: #0f172a;
     }
     .llm-kpi-sub {
       font-size: 0.78rem;
-      color: var(--bs-secondary-color, #64748b);
+      color: #64748b;
       margin-top: 0.15rem;
+    }
+    [data-bs-theme='dark'] .llm-kpi-card {
+      background: #1e293b !important;
+      border-color: #334155 !important;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
+    }
+    [data-bs-theme='dark'] .llm-kpi-title,
+    [data-bs-theme='dark'] .llm-kpi-sub {
+      color: #cbd5e1 !important;
+    }
+    [data-bs-theme='dark'] .llm-kpi-value {
+      color: #f8fafc !important;
     }
   "
 
