@@ -1,6 +1,6 @@
 Package: llmmetric
 Title: Psychometric Validation for Large Language Model Coding
-Version: 0.6.0
+Version: 0.7.0
 Authors@R: 
     person(
       given = "Marcus",
@@ -16,15 +16,17 @@ Description: Treats large language models explicitly as fallible measurement
     callable, or deterministic mock backends. Estimates Generalizability
     Theory variance components and Decision study reliability projections
     following Brennan (2001, ISBN:978-0-387-95282-6), calibration against
-    human gold standards and inter-rater reliability ceilings, temporal
-    drift, and Differential Prompt Functioning. Implements stratified and
-    active validation sampling alongside Prediction-Powered Inference
-    following Angelopoulos et al. (2023) <doi:10.1126/science.adi6000>,
-    supporting power-tuned estimation, Horvitz-Thompson inverse-probability
-    weighting, cross-fitted non-linear calibration, category prevalences,
-    clustered and multilevel extensions, validation sample-size planning,
-    American Psychological Association reporting tables, and 'ggplot2'
-    diagnostic visualizations.
+    human gold standards, multi-rater agreement (Krippendorff's alpha,
+    Gwet's AC1/AC2, Fleiss's kappa), temporal drift, and Differential Prompt
+    Functioning. Implements stratified and active validation sampling, joint
+    cost-reliability grant budget optimization, subgroup comparisons, and
+    Prediction-Powered Inference following Angelopoulos et al. (2023)
+    <doi:10.1126/science.adi6000>, supporting power-tuned estimation,
+    Horvitz-Thompson inverse-probability weighting, cross-fitted non-linear
+    calibration, category prevalences, clustered and multilevel extensions,
+    validation sample-size planning, American Psychological Association
+    reporting tables, 'ggplot2' diagnostic visualizations, and an optional
+    interactive 'Shiny' studio.
 License: MIT + file LICENSE
 URL: https://marcusharrisphd.com/llmmetric/,
     https://github.com/MarcusHarrisUConn/llmmetric
@@ -45,8 +47,10 @@ Imports:
     utils,
     withr
 Suggests: 
+    bslib,
     knitr,
     rmarkdown,
+    shiny,
     testthat (>= 3.0.0)
 VignetteBuilder: knitr
 Encoding: UTF-8

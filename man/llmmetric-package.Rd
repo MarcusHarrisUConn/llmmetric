@@ -25,11 +25,13 @@ Key workflow entry points:
 \code{\link[=coding_cache]{coding_cache()}}, \code{\link[=backend_openai]{backend_openai()}}, \code{\link[=backend_ollama]{backend_ollama()}},
 \code{\link[=backend_custom]{backend_custom()}}, \code{\link[=backend_mock]{backend_mock()}}
 \item Psychometrics & fairness: \code{\link[=g_study]{g_study()}}, \code{\link[=d_study]{d_study()}}, \code{\link[=calibration_metrics]{calibration_metrics()}},
-\code{\link[=human_irr]{human_irr()}}, \code{\link[=check_drift]{check_drift()}}, \code{\link[=dpf_test]{dpf_test()}}
+\code{\link[=human_irr]{human_irr()}}, \code{\link[=irr_agreement]{irr_agreement()}}, \code{\link[=check_drift]{check_drift()}}, \code{\link[=dpf_test]{dpf_test()}}
 \item Error-corrected inference & planning: \code{\link[=select_validation_sample]{select_validation_sample()}},
 \code{\link[=ppi_mean]{ppi_mean()}}, \code{\link[=ppi_proportion]{ppi_proportion()}}, \code{\link[=ppi_lm]{ppi_lm()}}, \code{\link[=ppi_glm]{ppi_glm()}},
-\code{\link[=ppi_calibrated]{ppi_calibrated()}}, \code{\link[=ppi_clustered]{ppi_clustered()}}, \code{\link[=ppi_lmer]{ppi_lmer()}},
-\code{\link[=ppi_sample_size]{ppi_sample_size()}}, \code{\link[=ppi_power]{ppi_power()}}, \code{\link[=format_apa_table]{format_apa_table()}}
+\code{\link[=ppi_calibrated]{ppi_calibrated()}}, \code{\link[=ppi_compare_groups]{ppi_compare_groups()}}, \code{\link[=ppi_clustered]{ppi_clustered()}}, \code{\link[=ppi_lmer]{ppi_lmer()}},
+\code{\link[=optimize_coding_budget]{optimize_coding_budget()}}, \code{\link[=ppi_sample_size]{ppi_sample_size()}}, \code{\link[=ppi_power]{ppi_power()}},
+\code{\link[=format_apa_table]{format_apa_table()}}
+\item Interactive studio: \code{\link[=llmmetric_app]{llmmetric_app()}}, \code{\link[=run_llmmetric_app]{run_llmmetric_app()}}
 }
 }
 \author{

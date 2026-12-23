@@ -50,12 +50,13 @@ reference:
       - backend_custom
 
   - title: LLM Psychometrics & Generalizability
-    desc: Generalizability Theory variance decomposition, Decision Studies, calibration against human gold standards, human ceilings, and drift monitoring.
+    desc: Generalizability Theory variance decomposition, Decision Studies, calibration against human gold standards, human ceilings, multi-rater agreement, and drift monitoring.
     contents:
       - g_study
       - d_study
       - calibration_metrics
       - human_irr
+      - irr_agreement
       - check_drift
 
   - title: Differential Prompt Functioning & Fairness
@@ -64,23 +65,31 @@ reference:
       - dpf_test
 
   - title: Prediction-Powered Inference & Multilevel Extensions
-    desc: Error-corrected estimators combining human validation subsets with large LLM-coded corpora, including Horvitz-Thompson active IPW-PPI and cross-fitted non-linear calibration.
+    desc: Error-corrected estimators combining human validation subsets with large LLM-coded corpora, including Horvitz-Thompson active IPW-PPI, cross-fitted non-linear calibration, and subgroup contrasts.
     contents:
       - ppi_mean
       - ppi_proportion
       - ppi_lm
       - ppi_glm
       - ppi_calibrated
+      - ppi_compare_groups
       - ppi_clustered
       - ppi_lmer
 
-  - title: Study Planning, Sampling & APA Reporting
-    desc: Stratified validation sampling, sample-size/power planning, and publication-ready APA 7th-edition tables.
+  - title: Study Planning, Sampling, Budget & APA Reporting
+    desc: Stratified validation sampling, joint cost-reliability budget optimization, sample-size/power planning, and publication-ready APA 7th-edition tables.
     contents:
       - select_validation_sample
+      - optimize_coding_budget
       - ppi_sample_size
       - ppi_power
       - format_apa_table
+
+  - title: Interactive Shiny Studio
+    desc: Optional bslib/Shiny interactive studio for Generalizability Theory, DPF, PPI++, and budget planning.
+    contents:
+      - llmmetric_app
+      - run_llmmetric_app
 
   - title: Diagnostic Visualizations
     desc: Publication-ready ggplot2 autoplot() methods for all diagnostic and inference objects.
@@ -89,10 +98,13 @@ reference:
       - autoplot.llm_d_study
       - autoplot.llm_calibration
       - autoplot.llm_human_irr
+      - autoplot.llm_irr_agreement
       - autoplot.llm_drift
       - autoplot.llm_dpf
       - autoplot.llm_ppi
+      - autoplot.llm_ppi_subgroup
       - autoplot.llm_ppi_power
+      - autoplot.llm_budget_plan
       - reexports
 
   - title: Datasets & Simulation

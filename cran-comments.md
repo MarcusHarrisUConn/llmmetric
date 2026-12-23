@@ -8,11 +8,13 @@ Checked across the following environments:
 
 ## Test, Coverage, Spelling & URL Verification
 
-- `testthat::test_local()`: all 734 unit tests, branch-coverage tests, adversarial security tests, peer red-team regression tests (`test-peer-redteam.R`), numerical edge-case tests, and Monte Carlo coverage proofs (standard PPI++, clustered/multilevel PPI++, active Horvitz-Thompson IPW-PPI++, and cross-fitted non-linear calibration) pass with 0 failures, 0 warnings, and 0 skips.
+- `devtools::test()`: all unit tests, branch-coverage tests, adversarial security tests, peer red-team regression tests (`test-peer-redteam.R`), v0.7.0 multi-rater IRR / budget optimizer / subgroup PPI++ / Shiny studio tests (`test-v070-features.R`), numerical edge-case tests, and Monte Carlo coverage proofs pass with 0 failures, 0 warnings, and 0 skips.
+- `covr::package_coverage()`: > 90% line coverage across the package.
 - `spelling::spell_check_package()`: 0 misspellings (domain terminology maintained in `inst/WORDLIST`).
 - `urlchecker::url_check()`: 0 issues across source and built tarball (package, README, citation, and vignette URLs).
-- All examples, tests, and 5 executable vignettes run completely offline without network access, write only to `tempdir()` with full cleanup, respect `<= 2` CPU cores, and leave global RNG/options state untouched via `withr::local_seed()` (zero `.GlobalEnv` modifications).
+- Optional suggested packages (`shiny`, `bslib`) are strictly guarded via `rlang::check_installed()` and verified under `_R_CHECK_FORCE_SUGGESTS_=false`.
+- All examples, tests, and 5 executable vignettes run completely offline without network access, write only to `tempdir()` with full cleanup, respect `<= 2` CPU cores, and leave global RNG/options state untouched via `withr::local_seed()` / `withr::with_seed()` (zero `.GlobalEnv` modifications).
 
 ## Downstream dependencies
 
-This is a new submission (version 0.6.0); there are no reverse dependencies.
+This is a new submission (version 0.7.0); there are no reverse dependencies.

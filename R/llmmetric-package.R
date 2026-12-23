@@ -18,11 +18,13 @@
 #'   [coding_cache()], [backend_openai()], [backend_ollama()],
 #'   [backend_custom()], [backend_mock()]
 #' - Psychometrics & fairness: [g_study()], [d_study()], [calibration_metrics()],
-#'   [human_irr()], [check_drift()], [dpf_test()]
+#'   [human_irr()], [irr_agreement()], [check_drift()], [dpf_test()]
 #' - Error-corrected inference & planning: [select_validation_sample()],
 #'   [ppi_mean()], [ppi_proportion()], [ppi_lm()], [ppi_glm()],
-#'   [ppi_calibrated()], [ppi_clustered()], [ppi_lmer()],
-#'   [ppi_sample_size()], [ppi_power()], [format_apa_table()]
+#'   [ppi_calibrated()], [ppi_compare_groups()], [ppi_clustered()], [ppi_lmer()],
+#'   [optimize_coding_budget()], [ppi_sample_size()], [ppi_power()],
+#'   [format_apa_table()]
+#' - Interactive studio: [llmmetric_app()], [run_llmmetric_app()]
 #'
 #' @keywords internal
 #' @importFrom rlang .data %||%

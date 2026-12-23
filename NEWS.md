@@ -1,3 +1,13 @@
+# llmmetric 0.7.0
+
+## New Features
+- **Nominal, Ordinal, Interval, and Ratio Inter-Rater Reliability (`irr_agreement()`, `autoplot.llm_irr_agreement()`):** Added a pure-R multi-rater agreement suite computing exact coincidence-matrix Krippendorff's alpha across all four measurement scales with arbitrary missing raters, Gwet's AC1 (nominal) and weighted AC2 (ordinal, interval, ratio) robust to the high-prevalence kappa paradox, pairwise percent agreement, Fleiss's kappa on complete/balanced subsets, and optional `withr::with_seed()` item-cluster bootstrap confidence intervals.
+- **Joint Cost-Reliability Budget Optimizer (`optimize_coding_budget()`, `autoplot.llm_budget_plan()`):** Couples G-theory D-study reliability projections with PPI++ asymptotic variance to trace the Pareto frontier across `(n_prompts, n_models, n_human)` allocations under a fixed grant budget and recommend the allocation maximizing effective downstream sample size.
+- **Subgroup PPI++ Mean Comparisons (`ppi_compare_groups()`, `autoplot.llm_ppi_subgroup()`):** Estimates group-stratified PPI / PPI++ means with group-specific rectifiers and optimal tuning weights alongside formal pairwise difference-in-means contrasts (with Welch-Satterthwaite small-sample df, Benjamini-Hochberg multiplicity adjustment, and an inverse-variance weighted omnibus Wald test) accounting for differential LLM bias across subgroups.
+- **Interactive Psychometric AI & PPI++ Studio (`llmmetric_app()`, `run_llmmetric_app()`, `inst/shiny/app/app.R`):** Added an optional `bslib`/Shiny studio (`shiny` and `bslib` in `Suggests:` only, guarded via `rlang::check_installed()`) featuring a Gold/Amber/Indigo `zephyr` theme, prominent Light/Dark toggle with adaptive `ggplot2` plots, built-in `ema_coded` + CSV upload support, and four interactive tabs (G-Study & D-Study, PPI++ vs. Naive Inference, Subgroup Fairness & DPF, and Budget & Sample-Size Planner).
+
+---
+
 # llmmetric 0.6.0
 
 ## Ecosystem Branding, Live PDF CI & CRAN Finalization
