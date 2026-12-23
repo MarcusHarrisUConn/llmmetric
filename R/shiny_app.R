@@ -142,7 +142,11 @@ llmmetric_shiny_ui <- function() {
   studio_css <- "
     html, body { max-width: 100%; overflow-x: hidden; }
     .navbar { max-width: 100%; overflow-x: hidden; padding-left: 1rem; padding-right: 1rem; }
-    .navbar-brand { flex-shrink: 1; min-width: 0; font-weight: 700; letter-spacing: -0.01em; }
+    .navbar-brand { flex-shrink: 1; min-width: 0; font-weight: 700; letter-spacing: -0.01em; white-space: nowrap; }
+    .navbar .navbar-nav { flex-wrap: nowrap; align-items: center; }
+    .navbar .nav-link { font-size: 0.9rem; padding-left: 0.6rem; padding-right: 0.6rem; white-space: nowrap; }
+    [data-bs-theme='dark'] .btn-outline-secondary { color: #e2e8f0; border-color: #94a3b8; }
+    [data-bs-theme='dark'] .btn-outline-secondary:hover { background-color: #334155; color: #ffffff; border-color: #cbd5e1; }
     .llm-hero {
       background: linear-gradient(120deg, #312e81 0%, #6366f1 50%, #f59e0b 100%);
       color: #ffffff;
@@ -155,8 +159,8 @@ llmmetric_shiny_ui <- function() {
     .llm-hero p { margin: 0; font-size: 0.92rem; opacity: 0.94; color: #f8fafc; }
     .llm-kpi-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-      gap: 0.85rem;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 0.75rem;
       margin-bottom: 1rem;
     }
     .llm-kpi-card {
@@ -292,9 +296,9 @@ llmmetric_shiny_ui <- function() {
             "ppi_method",
             "Estimator Method",
             choices = c(
-              "Power-Tuned PPI++ (auto lambda)" = "ppi++",
+              "PPI++ (auto lambda)" = "ppi++",
               "Standard PPI (lambda = 1)" = "ppi",
-              "Cross-Fitted Calibrated PPI++" = "calibrated"
+              "Calibrated PPI++" = "calibrated"
             ),
             selected = "ppi++"
           ),
