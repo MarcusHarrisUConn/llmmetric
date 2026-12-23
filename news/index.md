@@ -1,5 +1,51 @@
 # Changelog
 
+## llmmetric 0.7.0
+
+### New Features
+
+- **Nominal, Ordinal, Interval, and Ratio Inter-Rater Reliability
+  ([`irr_agreement()`](https://marcusharrisphd.com/llmmetric/reference/irr_agreement.md),
+  [`autoplot.llm_irr_agreement()`](https://marcusharrisphd.com/llmmetric/reference/autoplot.llm_irr_agreement.md)):**
+  Added a pure-R multi-rater agreement suite computing exact
+  coincidence-matrix Krippendorff’s alpha across all four measurement
+  scales with arbitrary missing raters, Gwet’s AC1 (nominal) and
+  weighted AC2 (ordinal, interval, ratio) robust to the high-prevalence
+  kappa paradox, pairwise percent agreement, Fleiss’s kappa on
+  complete/balanced subsets, and optional
+  [`withr::with_seed()`](https://withr.r-lib.org/reference/with_seed.html)
+  item-cluster bootstrap confidence intervals.
+- **Joint Cost-Reliability Budget Optimizer
+  ([`optimize_coding_budget()`](https://marcusharrisphd.com/llmmetric/reference/optimize_coding_budget.md),
+  [`autoplot.llm_budget_plan()`](https://marcusharrisphd.com/llmmetric/reference/autoplot.llm_budget_plan.md)):**
+  Couples G-theory D-study reliability projections with PPI++ asymptotic
+  variance to trace the Pareto frontier across
+  `(n_prompts, n_models, n_human)` allocations under a fixed grant
+  budget and recommend the allocation maximizing effective downstream
+  sample size.
+- **Subgroup PPI++ Mean Comparisons
+  ([`ppi_compare_groups()`](https://marcusharrisphd.com/llmmetric/reference/ppi_compare_groups.md),
+  [`autoplot.llm_ppi_subgroup()`](https://marcusharrisphd.com/llmmetric/reference/autoplot.llm_ppi_subgroup.md)):**
+  Estimates group-stratified PPI / PPI++ means with group-specific
+  rectifiers and optimal tuning weights alongside formal pairwise
+  difference-in-means contrasts (with Welch-Satterthwaite small-sample
+  df, Benjamini-Hochberg multiplicity adjustment, and an
+  inverse-variance weighted omnibus Wald test) accounting for
+  differential LLM bias across subgroups.
+- **Interactive Psychometric AI & PPI++ Studio
+  ([`llmmetric_app()`](https://marcusharrisphd.com/llmmetric/reference/llmmetric_app.md),
+  [`run_llmmetric_app()`](https://marcusharrisphd.com/llmmetric/reference/run_llmmetric_app.md),
+  `inst/shiny/app/app.R`):** Added an optional `bslib`/Shiny studio
+  (`shiny` and `bslib` in `Suggests:` only, guarded via
+  [`rlang::check_installed()`](https://rlang.r-lib.org/reference/is_installed.html))
+  featuring a Gold/Amber/Indigo `zephyr` theme, prominent Light/Dark
+  toggle with adaptive `ggplot2` plots, built-in `ema_coded` + CSV
+  upload support, and four interactive tabs (G-Study & D-Study, PPI++
+  vs. Naive Inference, Subgroup Fairness & DPF, and Budget & Sample-Size
+  Planner).
+
+------------------------------------------------------------------------
+
 ## llmmetric 0.6.0
 
 ### Ecosystem Branding, Live PDF CI & CRAN Finalization

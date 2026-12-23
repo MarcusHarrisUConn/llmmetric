@@ -33,6 +33,7 @@ Key workflow entry points:
   [`d_study()`](https://marcusharrisphd.com/llmmetric/reference/d_study.md),
   [`calibration_metrics()`](https://marcusharrisphd.com/llmmetric/reference/calibration_metrics.md),
   [`human_irr()`](https://marcusharrisphd.com/llmmetric/reference/human_irr.md),
+  [`irr_agreement()`](https://marcusharrisphd.com/llmmetric/reference/irr_agreement.md),
   [`check_drift()`](https://marcusharrisphd.com/llmmetric/reference/check_drift.md),
   [`dpf_test()`](https://marcusharrisphd.com/llmmetric/reference/dpf_test.md)
 
@@ -43,11 +44,17 @@ Key workflow entry points:
   [`ppi_lm()`](https://marcusharrisphd.com/llmmetric/reference/ppi_lm.md),
   [`ppi_glm()`](https://marcusharrisphd.com/llmmetric/reference/ppi_glm.md),
   [`ppi_calibrated()`](https://marcusharrisphd.com/llmmetric/reference/ppi_calibrated.md),
+  [`ppi_compare_groups()`](https://marcusharrisphd.com/llmmetric/reference/ppi_compare_groups.md),
   [`ppi_clustered()`](https://marcusharrisphd.com/llmmetric/reference/ppi_clustered.md),
   [`ppi_lmer()`](https://marcusharrisphd.com/llmmetric/reference/ppi_lmer.md),
+  [`optimize_coding_budget()`](https://marcusharrisphd.com/llmmetric/reference/optimize_coding_budget.md),
   [`ppi_sample_size()`](https://marcusharrisphd.com/llmmetric/reference/ppi_sample_size.md),
   [`ppi_power()`](https://marcusharrisphd.com/llmmetric/reference/ppi_power.md),
   [`format_apa_table()`](https://marcusharrisphd.com/llmmetric/reference/format_apa_table.md)
+
+- Interactive studio:
+  [`llmmetric_app()`](https://marcusharrisphd.com/llmmetric/reference/llmmetric_app.md),
+  [`run_llmmetric_app()`](https://marcusharrisphd.com/llmmetric/reference/run_llmmetric_app.md)
 
 ## Author
 

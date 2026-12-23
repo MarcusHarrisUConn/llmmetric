@@ -42,8 +42,8 @@ integrity-checked caches, and pluggable backends.
 ## LLM Psychometrics & Generalizability
 
 Generalizability Theory variance decomposition, Decision Studies,
-calibration against human gold standards, human ceilings, and drift
-monitoring.
+calibration against human gold standards, human ceilings, multi-rater
+agreement, and drift monitoring.
 
 - [`g_study()`](https://marcusharrisphd.com/llmmetric/reference/g_study.md)
   : Generalizability Study (G-Study) for Multi-Facet LLM Coding
@@ -54,6 +54,8 @@ monitoring.
   : Calibration Metrics Comparing LLM Scores to Human Gold Standards
 - [`human_irr()`](https://marcusharrisphd.com/llmmetric/reference/human_irr.md)
   : Human Inter-Rater Reliability (IRR) Ceiling Benchmark
+- [`irr_agreement()`](https://marcusharrisphd.com/llmmetric/reference/irr_agreement.md)
+  : Nominal, Ordinal, Interval, and Ratio Inter-Rater Reliability Suite
 - [`check_drift()`](https://marcusharrisphd.com/llmmetric/reference/check_drift.md)
   : Test for Temporal or Model-Version Scoring Drift
 
@@ -68,8 +70,8 @@ prompt-level FDR screening.
 ## Prediction-Powered Inference & Multilevel Extensions
 
 Error-corrected estimators combining human validation subsets with large
-LLM-coded corpora, including Horvitz-Thompson active IPW-PPI and
-cross-fitted non-linear calibration.
+LLM-coded corpora, including Horvitz-Thompson active IPW-PPI,
+cross-fitted non-linear calibration, and subgroup contrasts.
 
 - [`ppi_mean()`](https://marcusharrisphd.com/llmmetric/reference/ppi_mean.md)
   : Prediction-Powered Mean Estimation (PPI / PPI++ / Active IPW-PPI)
@@ -89,6 +91,9 @@ cross-fitted non-linear calibration.
 - [`ppi_calibrated()`](https://marcusharrisphd.com/llmmetric/reference/ppi_calibrated.md)
   : Cross-Fitted Non-Linear Calibration for Prediction-Powered Inference
 
+- [`ppi_compare_groups()`](https://marcusharrisphd.com/llmmetric/reference/ppi_compare_groups.md)
+  : Subgroup Prediction-Powered Inference (PPI++) Mean Comparisons
+
 - [`ppi_clustered()`](https://marcusharrisphd.com/llmmetric/reference/ppi_clustered.md)
   : Cluster-Robust Prediction-Powered Inference (PPI / PPI++)
 
@@ -97,14 +102,18 @@ cross-fitted non-linear calibration.
 
   Multilevel Random-Intercept Prediction-Powered Inference (`ppi_lmer`)
 
-## Study Planning, Sampling & APA Reporting
+## Study Planning, Sampling, Budget & APA Reporting
 
-Stratified validation sampling, sample-size/power planning, and
-publication-ready APA 7th-edition tables.
+Stratified validation sampling, joint cost-reliability budget
+optimization, sample-size/power planning, and publication-ready APA
+7th-edition tables.
 
 - [`select_validation_sample()`](https://marcusharrisphd.com/llmmetric/reference/select_validation_sample.md)
   : Select a Human Validation Sample with Exact Inclusion Probabilities
   & IPW Weights
+- [`optimize_coding_budget()`](https://marcusharrisphd.com/llmmetric/reference/optimize_coding_budget.md)
+  : Joint Cost-Reliability Budget Optimizer for LLM Coding and PPI++
+  Validation
 - [`ppi_sample_size()`](https://marcusharrisphd.com/llmmetric/reference/ppi_sample_size.md)
   : Plan Human Validation Sample Size for Prediction-Powered Inference
   (PPI++)
@@ -112,6 +121,16 @@ publication-ready APA 7th-edition tables.
   : Compute Projected Precision and Statistical Power for PPI++
 - [`format_apa_table()`](https://marcusharrisphd.com/llmmetric/reference/format_apa_table.md)
   : Format Publication-Ready APA Comparison Tables
+
+## Interactive Shiny Studio
+
+Optional bslib/Shiny interactive studio for Generalizability Theory,
+DPF, PPI++, and budget planning.
+
+- [`llmmetric_app()`](https://marcusharrisphd.com/llmmetric/reference/llmmetric_app.md)
+  : Build the Interactive llmmetric Psychometric AI & PPI++ Studio
+- [`run_llmmetric_app()`](https://marcusharrisphd.com/llmmetric/reference/run_llmmetric_app.md)
+  : Launch the Interactive llmmetric Psychometric AI & PPI++ Studio
 
 ## Diagnostic Visualizations
 
@@ -126,6 +145,8 @@ inference objects.
   : Plot LLM-vs-Human Calibration Diagnostics
 - [`autoplot(`*`<llm_human_irr>`*`)`](https://marcusharrisphd.com/llmmetric/reference/autoplot.llm_human_irr.md)
   : Plot Human Inter-Rater Reliability Ceiling vs. LLM Calibration
+- [`autoplot(`*`<llm_irr_agreement>`*`)`](https://marcusharrisphd.com/llmmetric/reference/autoplot.llm_irr_agreement.md)
+  : Plot Inter-Rater Reliability Agreement Summary
 - [`autoplot(`*`<llm_drift>`*`)`](https://marcusharrisphd.com/llmmetric/reference/autoplot.llm_drift.md)
   : Plot Temporal or Model-Version Scoring Drift
 - [`autoplot(`*`<llm_dpf>`*`)`](https://marcusharrisphd.com/llmmetric/reference/autoplot.llm_dpf.md)
@@ -133,8 +154,12 @@ inference objects.
 - [`autoplot(`*`<llm_ppi>`*`)`](https://marcusharrisphd.com/llmmetric/reference/autoplot.llm_ppi.md)
   : Plot Prediction-Powered Inference vs. Human-Only & Naive LLM
   Benchmarks
+- [`autoplot(`*`<llm_ppi_subgroup>`*`)`](https://marcusharrisphd.com/llmmetric/reference/autoplot.llm_ppi_subgroup.md)
+  : Plot Subgroup PPI++ Means and Pairwise Contrasts
 - [`autoplot(`*`<llm_ppi_power>`*`)`](https://marcusharrisphd.com/llmmetric/reference/autoplot.llm_ppi_power.md)
   : Plot PPI++ Power or Standard Error Curves
+- [`autoplot(`*`<llm_budget_plan>`*`)`](https://marcusharrisphd.com/llmmetric/reference/autoplot.llm_budget_plan.md)
+  : Plot Joint Cost-Reliability Budget Pareto Frontier
 - [`reexports`](https://marcusharrisphd.com/llmmetric/reference/reexports.md)
   [`autoplot`](https://marcusharrisphd.com/llmmetric/reference/reexports.md)
   : Objects exported from other packages

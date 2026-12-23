@@ -7,7 +7,7 @@
 
     <a class="navbar-brand me-2" href="../index.html">llmmetric</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.6.0</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.7.0</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -47,6 +47,20 @@
       <small>Source: <a href="https://github.com/MarcusHarrisUConn/llmmetric/blob/main/NEWS.md" class="external-link"><code>NEWS.md</code></a></small>
     </div>
 
+    <div class="section level2">
+<h2 class="pkg-version" data-toc-text="0.7.0" id="llmmetric-070">llmmetric 0.7.0<a class="anchor" aria-label="anchor" href="#llmmetric-070"></a></h2>
+<div class="section level3">
+<h3 id="new-features-0-7-0">New Features<a class="anchor" aria-label="anchor" href="#new-features-0-7-0"></a></h3>
+<ul><li>
+<strong>Nominal, Ordinal, Interval, and Ratio Inter-Rater Reliability (<code><a href="../reference/irr_agreement.html">irr_agreement()</a></code>, <code><a href="../reference/autoplot.llm_irr_agreement.html">autoplot.llm_irr_agreement()</a></code>):</strong> Added a pure-R multi-rater agreement suite computing exact coincidence-matrix Krippendorff’s alpha across all four measurement scales with arbitrary missing raters, Gwet’s AC1 (nominal) and weighted AC2 (ordinal, interval, ratio) robust to the high-prevalence kappa paradox, pairwise percent agreement, Fleiss’s kappa on complete/balanced subsets, and optional <code><a href="https://withr.r-lib.org/reference/with_seed.html" class="external-link">withr::with_seed()</a></code> item-cluster bootstrap confidence intervals.</li>
+<li>
+<strong>Joint Cost-Reliability Budget Optimizer (<code><a href="../reference/optimize_coding_budget.html">optimize_coding_budget()</a></code>, <code><a href="../reference/autoplot.llm_budget_plan.html">autoplot.llm_budget_plan()</a></code>):</strong> Couples G-theory D-study reliability projections with PPI++ asymptotic variance to trace the Pareto frontier across <code>(n_prompts, n_models, n_human)</code> allocations under a fixed grant budget and recommend the allocation maximizing effective downstream sample size.</li>
+<li>
+<strong>Subgroup PPI++ Mean Comparisons (<code><a href="../reference/ppi_compare_groups.html">ppi_compare_groups()</a></code>, <code><a href="../reference/autoplot.llm_ppi_subgroup.html">autoplot.llm_ppi_subgroup()</a></code>):</strong> Estimates group-stratified PPI / PPI++ means with group-specific rectifiers and optimal tuning weights alongside formal pairwise difference-in-means contrasts (with Welch-Satterthwaite small-sample df, Benjamini-Hochberg multiplicity adjustment, and an inverse-variance weighted omnibus Wald test) accounting for differential LLM bias across subgroups.</li>
+<li>
+<strong>Interactive Psychometric AI &amp; PPI++ Studio (<code><a href="../reference/llmmetric_app.html">llmmetric_app()</a></code>, <code><a href="../reference/run_llmmetric_app.html">run_llmmetric_app()</a></code>, <code>inst/shiny/app/app.R</code>):</strong> Added an optional <code>bslib</code>/Shiny studio (<code>shiny</code> and <code>bslib</code> in <code>Suggests:</code> only, guarded via <code><a href="https://rlang.r-lib.org/reference/is_installed.html" class="external-link">rlang::check_installed()</a></code>) featuring a Gold/Amber/Indigo <code>zephyr</code> theme, prominent Light/Dark toggle with adaptive <code>ggplot2</code> plots, built-in <code>ema_coded</code> + CSV upload support, and four interactive tabs (G-Study &amp; D-Study, PPI++ vs. Naive Inference, Subgroup Fairness &amp; DPF, and Budget &amp; Sample-Size Planner).</li>
+</ul><hr></div>
+</div>
     <div class="section level2">
 <h2 class="pkg-version" data-toc-text="0.6.0" id="llmmetric-060">llmmetric 0.6.0<a class="anchor" aria-label="anchor" href="#llmmetric-060"></a></h2>
 <div class="section level3">

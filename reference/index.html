@@ -7,7 +7,7 @@
 
     <a class="navbar-brand me-2" href="../index.html">llmmetric</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.6.0</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.7.0</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -163,7 +163,7 @@
       </dl></div><div class="section level2">
       <h2 id="llm-psychometrics-generalizability">LLM Psychometrics &amp; Generalizability<a class="anchor" aria-label="anchor" href="#llm-psychometrics-generalizability"></a></h2>
 
-      <div class="section-desc"><p>Generalizability Theory variance decomposition, Decision Studies, calibration against human gold standards, human ceilings, and drift monitoring.</p></div>
+      <div class="section-desc"><p>Generalizability Theory variance decomposition, Decision Studies, calibration against human gold standards, human ceilings, multi-rater agreement, and drift monitoring.</p></div>
 
       <dl></dl></div><div class="section level2">
 
@@ -200,6 +200,13 @@
 
         <dt>
 
+          <code><a href="irr_agreement.html">irr_agreement()</a></code>
+
+        </dt>
+        <dd>Nominal, Ordinal, Interval, and Ratio Inter-Rater Reliability Suite</dd>
+
+        <dt>
+
           <code><a href="check_drift.html">check_drift()</a></code>
 
         </dt>
@@ -223,7 +230,7 @@
       </dl></div><div class="section level2">
       <h2 id="prediction-powered-inference-multilevel-extensions">Prediction-Powered Inference &amp; Multilevel Extensions<a class="anchor" aria-label="anchor" href="#prediction-powered-inference-multilevel-extensions"></a></h2>
 
-      <div class="section-desc"><p>Error-corrected estimators combining human validation subsets with large LLM-coded corpora, including Horvitz-Thompson active IPW-PPI and cross-fitted non-linear calibration.</p></div>
+      <div class="section-desc"><p>Error-corrected estimators combining human validation subsets with large LLM-coded corpora, including Horvitz-Thompson active IPW-PPI, cross-fitted non-linear calibration, and subgroup contrasts.</p></div>
 
       <dl></dl></div><div class="section level2">
 
@@ -267,6 +274,13 @@
 
         <dt>
 
+          <code><a href="ppi_compare_groups.html">ppi_compare_groups()</a></code>
+
+        </dt>
+        <dd>Subgroup Prediction-Powered Inference (PPI++) Mean Comparisons</dd>
+
+        <dt>
+
           <code><a href="ppi_clustered.html">ppi_clustered()</a></code>
 
         </dt>
@@ -279,9 +293,9 @@
         </dt>
         <dd>Multilevel Random-Intercept Prediction-Powered Inference (<code>ppi_lmer</code>)</dd>
       </dl></div><div class="section level2">
-      <h2 id="study-planning-sampling-apa-reporting">Study Planning, Sampling &amp; APA Reporting<a class="anchor" aria-label="anchor" href="#study-planning-sampling-apa-reporting"></a></h2>
+      <h2 id="study-planning-sampling-budget-apa-reporting">Study Planning, Sampling, Budget &amp; APA Reporting<a class="anchor" aria-label="anchor" href="#study-planning-sampling-budget-apa-reporting"></a></h2>
 
-      <div class="section-desc"><p>Stratified validation sampling, sample-size/power planning, and publication-ready APA 7th-edition tables.</p></div>
+      <div class="section-desc"><p>Stratified validation sampling, joint cost-reliability budget optimization, sample-size/power planning, and publication-ready APA 7th-edition tables.</p></div>
 
       <dl></dl></div><div class="section level2">
 
@@ -294,6 +308,13 @@
 
         </dt>
         <dd>Select a Human Validation Sample with Exact Inclusion Probabilities &amp; IPW Weights</dd>
+
+        <dt>
+
+          <code><a href="optimize_coding_budget.html">optimize_coding_budget()</a></code>
+
+        </dt>
+        <dd>Joint Cost-Reliability Budget Optimizer for LLM Coding and PPI++ Validation</dd>
 
         <dt>
 
@@ -315,6 +336,29 @@
 
         </dt>
         <dd>Format Publication-Ready APA Comparison Tables</dd>
+      </dl></div><div class="section level2">
+      <h2 id="interactive-shiny-studio">Interactive Shiny Studio<a class="anchor" aria-label="anchor" href="#interactive-shiny-studio"></a></h2>
+
+      <div class="section-desc"><p>Optional bslib/Shiny interactive studio for Generalizability Theory, DPF, PPI++, and budget planning.</p></div>
+
+      <dl></dl></div><div class="section level2">
+
+
+
+
+      <dl><dt>
+
+          <code><a href="llmmetric_app.html">llmmetric_app()</a></code>
+
+        </dt>
+        <dd>Build the Interactive llmmetric Psychometric AI &amp; PPI++ Studio</dd>
+
+        <dt>
+
+          <code><a href="run_llmmetric_app.html">run_llmmetric_app()</a></code>
+
+        </dt>
+        <dd>Launch the Interactive llmmetric Psychometric AI &amp; PPI++ Studio</dd>
       </dl></div><div class="section level2">
       <h2 id="diagnostic-visualizations">Diagnostic Visualizations<a class="anchor" aria-label="anchor" href="#diagnostic-visualizations"></a></h2>
 
@@ -355,6 +399,13 @@
 
         <dt>
 
+          <code><a href="autoplot.llm_irr_agreement.html">autoplot(<i>&lt;llm_irr_agreement&gt;</i>)</a></code>
+
+        </dt>
+        <dd>Plot Inter-Rater Reliability Agreement Summary</dd>
+
+        <dt>
+
           <code><a href="autoplot.llm_drift.html">autoplot(<i>&lt;llm_drift&gt;</i>)</a></code>
 
         </dt>
@@ -376,10 +427,24 @@
 
         <dt>
 
+          <code><a href="autoplot.llm_ppi_subgroup.html">autoplot(<i>&lt;llm_ppi_subgroup&gt;</i>)</a></code>
+
+        </dt>
+        <dd>Plot Subgroup PPI++ Means and Pairwise Contrasts</dd>
+
+        <dt>
+
           <code><a href="autoplot.llm_ppi_power.html">autoplot(<i>&lt;llm_ppi_power&gt;</i>)</a></code>
 
         </dt>
         <dd>Plot PPI++ Power or Standard Error Curves</dd>
+
+        <dt>
+
+          <code><a href="autoplot.llm_budget_plan.html">autoplot(<i>&lt;llm_budget_plan&gt;</i>)</a></code>
+
+        </dt>
+        <dd>Plot Joint Cost-Reliability Budget Pareto Frontier</dd>
 
         <dt>
 
